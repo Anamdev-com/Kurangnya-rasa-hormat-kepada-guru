@@ -1,0 +1,1 @@
+# Kurangnya-rasa-hormat-kepada-guru
